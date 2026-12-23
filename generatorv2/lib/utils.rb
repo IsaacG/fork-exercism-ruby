@@ -36,7 +36,7 @@ module Utils
   end
 
   def additional_json(json)
-    file_path = "./exercises/practice/#{@exercise}/.meta/additional_tests.json"
+    file_path = "./exercises/practice/#{@exercise}/.meta/additional-test-cases.json"
     return unless File.exist?(file_path)
 
     JSON.parse(File.read(file_path))['cases'].each do |test|
